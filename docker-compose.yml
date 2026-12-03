@@ -1,9 +1,6 @@
 services:
   runner:
     image: ishan27g/routpost-runner:latest
-    environment:
-      GATEWAY_TOKEN_URL: http://host.docker.internal:8030
-      GATEWAY_NATS_ADDR: host.docker.internal:7423
     volumes:
       - ./runner_data:/runner_data
     restart: unless-stopped
